@@ -82,5 +82,19 @@
   "inversion": 3643324,
   "roas_meta": 8.4,
   "roas_google": 13.0
+ },
+ {
+  "semana": "11.4",
+  "archivo": "11-4.html",
+  "fechas": "23 al 29 nov 2026",
+  "mes": "Noviembre 2026",
+  "mahalo": 78585180,
+  "pv": 0.787,
+  "shopify": 86237460,
+  "pedidos": 289,
+  "conversion": 0.0115,
+  "inversion": 6587214,
+  "roas_meta": 11.4,
+  "roas_google": 21.9
  }
 ]
