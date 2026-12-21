@@ -124,5 +124,19 @@
   "inversion": 3650237,
   "roas_meta": 5.6,
   "roas_google": 6.2
+ },
+ {
+  "semana": "12.3",
+  "archivo": "12-3.html",
+  "fechas": "14 al 20 dic 2026",
+  "mes": "Diciembre 2026",
+  "mahalo": 24469470,
+  "pv": 0.446,
+  "shopify": 24521030,
+  "pedidos": 94,
+  "conversion": 0.0053,
+  "inversion": 3968929,
+  "roas_meta": 5.8,
+  "roas_google": 7.6
  }
 ]
