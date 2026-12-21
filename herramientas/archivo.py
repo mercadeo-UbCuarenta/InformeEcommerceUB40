@@ -37,9 +37,9 @@ for p in [R/'index.html', *sorted((R/'semanas').glob('*.html')), *map(pathlib.Pa
 
 head = (R/'index.html').read_text(encoding='utf-8')
 css = head[head.index(':root{'):head.index('*{box-sizing')]
-M = lambda v: '$' + f'{round(v):,}'.replace(',', '.')
+M = lambda v: 'Pendiente' if v is None else '$' + f'{round(v):,}'.replace(',', '.')
 P = lambda v, d=1: f'{v*100:.{d}f}'.replace('.', ',') + ' %'
-X = lambda v: f'{v:.1f}'.replace('.', ',') + '×'
+X = lambda v: 'Pendiente' if v is None else f'{v:.1f}'.replace('.', ',') + '×'
 rows = ''
 for k, s in enumerate(reversed(S)):
     rows += (f'<tr{" class=cur" if k==0 else ""}><td><a href="semanas/{s["archivo"]}"><b>{s["semana"]}</b></a><small>{s["fechas"]}</small></td>'
